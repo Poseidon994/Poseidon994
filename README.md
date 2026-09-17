@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Poseidon994 
 - 👀 I’m interested in freelance coding and hackathhons
-- 🌱 I’m currently learning c++,c,AI and Data Science
+- 🌱 I’m currently exploring C++, C, Python, AI and Data Science
 - 💞️ I’m looking to collaborate on future projects requiring assistance
 - 📫 Reach me @ poseidon.09092004@gmail.com
 
