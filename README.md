@@ -4,7 +4,12 @@
 - 💞️ I’m looking to collaborate on future projects requiring assistance
 - 📫 Reach me @ bharadwajom07@gmail.com
 
-<!---
-Poseidon994/Poseidon994 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+<a href="https://gitscore.live/Poseidon994">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/Poseidon994?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/Poseidon994?style=card" alt="GitScore for Poseidon994" />
+  </picture>
+</a>
+
+
