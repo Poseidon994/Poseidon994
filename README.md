@@ -31,7 +31,6 @@ I'm always excited to collaborate, exchange ideas, and work on meaningful projec
 
 - 🌐 **Portfolio:** [poseidon994.github.io/Portfolio](https://poseidon994.github.io/Portfolio/)
 - 📧 **Email:** bharadwajom07@gmail.com
-- 💻 **GitHub:** *A potentially unsafe link has been removed*
 
 **Let's connect, collaborate, and build something amazing together! 🚀**
 
